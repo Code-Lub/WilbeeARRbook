@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A. R. Rahman — Birthday Scene Songbook</title>
+<meta name="claude:search" content="A dark, gold-accented songbook of A. R. Rahman Tamil film soundtracks grouped by music label (Sony Music and Saregama). Browse movie cards, search songs, singers and moods, open any film for its full tracklist with YouTube and IMDb links, and bookmark songs into a scene shortlist with notes. Works like a setlist planner for a tribute concert or storyboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--s1:#0D0D10;--s2:#16161A;--line:rgba(255,255,255,.08);--gline:rgba(212,175,55,.45);--ink:#F5F5F7;--mute:#86868B;--gold:#D4AF37;--goldsoft:rgba(212,175,55,.12);--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.nav{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-block:12px}
+.brand{font-weight:600;font-size:15px;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+.brand b{color:var(--gold);font-weight:600}
+.search{position:relative;flex:1 1 260px;max-width:380px}
+.search input{width:100%;height:40px;border-radius:999px;border:1px solid var(--line);background:var(--s1);padding:0 16px 0 38px;font-size:16px;outline:none;transition:border-color .2s}
+.search input:focus{border-color:var(--gline)}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--mute)}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;font-size:13px;font-weight:500;color:var(--mute);cursor:pointer;transition:all .2s}
+.pill:hover{color:var(--ink);border-color:rgba(255,255,255,.2)}
+.pill[aria-pressed=true]{background:var(--ink);color:#000;border-color:var(--ink)}
+.slbtn{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--gline);background:var(--goldsoft);color:var(--gold);font-size:13px;font-weight:500;cursor:pointer;display:flex;align-items:center;gap:6px}
+.slbtn svg{width:14px;height:14px}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <div class="brand">A. R. Rahman — <b>Birthday Scene Songbook</b></div>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search films, songs, singers, moods" aria-label="Search"></label>
+    <div class="pills" role="group" aria-label="Filter">
+      <button class="pill" data-f="all" aria-pressed="true">All</button>
+      <button class="pill" data-f="Sony Music" aria-pressed="false">Sony Music</button>
+      <button class="pill" data-f="Saregama" aria-pressed="false">Saregama</button>
+      <button class="pill" data-f="theme" aria-pressed="false">Has Title / Theme Songs</button>
+    </div>
+    <button class="slbtn" id="openSl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>Shortlist <span id="slCount">0</span></button>
+  </div>
+</header>
+
+<style>
+.hero{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.hero .kick{color:var(--gold);font-size:13px;font-weight:500;margin:0 0 14px}
+.hero h1{font:500 clamp(42px,6vw,72px)/1.02 var(--serif);margin:0;letter-spacing:-.01em}
+.hero h1 i{color:var(--gold);font-weight:500}
+.hero p.lede{color:var(--mute);max-width:620px;margin:16px 0 36px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;max-width:720px}
+.stat{background:var(--s1);padding:20px 22px}
+.stat b{display:block;font:500 40px/1 var(--serif);color:var(--ink)}
+.stat:last-child b{color:var(--gold)}
+.stat span{display:block;color:var(--mute);font-size:13px;margin-top:8px}
+@media(max-width:520px){.stat{padding:16px}.stat b{font-size:30px}}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <p class="kick">A tribute catalogue · 6 January</p>
+    <h1>The music of <i>A. R. Rahman</i>,<br>chosen scene by scene.</h1>
+    <p class="lede">Browse the Tamil soundtracks by label, open any film for its full tracklist, and bookmark songs for each moment of the birthday storyboard.</p>
+    <div class="stats">
+      <div class="stat"><b id="stM">—</b><span>Total movies</span></div>
+      <div class="stat"><b id="stS">—</b><span>Total songs</span></div>
+      <div class="stat"><b id="stT">—</b><span>Title / theme songs</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+main{padding:24px 0 80px}
+.label{padding-top:56px}
+.lhead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:28px}
+.lhead h2{font:600 clamp(30px,4vw,44px)/1 var(--serif);margin:0;letter-spacing:.06em}
+.lhead span{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--gline);box-shadow:0 18px 40px -18px rgba(212,175,55,.25)}
+.poster{position:relative;aspect-ratio:3/4;background:var(--s2);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;padding:18px}
+.poster .pt{margin-top:auto;margin-bottom:6px}
+.pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.poster.has-img .pimg{opacity:1;z-index:2}
+.poster.has-img .py,.poster.has-img .pt,.poster.has-img .pc{visibility:hidden}
+.poster svg.motif{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
+.poster .py{position:relative;color:var(--gold);font-size:12px;font-weight:500;letter-spacing:.04em}
+.poster .pt{position:relative;text-shadow:0 2px 12px #000;font:600 30px/1.02 var(--serif);color:var(--ink);overflow-wrap:break-word}
+.poster .pc{position:relative;color:var(--mute);font-size:11px}
+.cbody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cbody h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.cbody h3 small{color:var(--mute);font-weight:400;font-size:14px;margin-left:6px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.bdg{font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute);background:rgba(255,255,255,.03)}
+.bdg.g{color:var(--gold);border-color:var(--gline);background:var(--goldsoft)}
+.bdg.w{color:#d9a36a;border-color:rgba(217,163,106,.35)}
+.match{font-size:12px;color:var(--gold)}
+.empty{color:var(--mute);padding:40px 0;text-align:center}
+</style>
+<main class="wrap" id="catalog">
+  <p class="empty" id="loading">Loading the catalogue…</p>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute);font-size:13px}
+footer p{margin:0 0 8px;max-width:760px}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Tracklists, singers, lyricists and durations were checked against Wikipedia soundtrack listings in December 2026; films marked “verify” have gaps. Genre, theme, instrument and scene tags are editorial notes for planning.</p>
+    <p>Links: song YouTube buttons open a YouTube search unless a verified video was known (“Aachi Aachi”). IMDb buttons go straight to the film where its IMDb ID was confirmed, otherwise to an IMDb search.</p>
+  </div>
+</footer>
+
+<style>
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;align-items:flex-start;justify-content:center;padding:4vh 16px;overflow-y:auto}
+.scrim.on{display:flex}
+.sheet{width:100%;max-width:980px;background:rgba(13,13,16,.92);backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);border:1px solid var(--line);border-radius:24px;overflow:hidden;animation:rise .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+.mhead{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:28px;border-bottom:1px solid var(--line);position:relative}
+@media(max-width:600px){.mhead{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:20px}}
+.mhead .poster{border-radius:12px;padding:12px;border:1px solid var(--line)}
+.mhead .poster .pt{font-size:17px;overflow-wrap:normal}
+@media(max-width:600px){.mhead .poster .pt{display:none}}
+.mhead h2{font:600 clamp(30px,4vw,44px)/1.05 var(--serif);margin:2px 0 10px;padding-right:40px}
+.meta1{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mute);font-size:14px;margin-bottom:16px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.act{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--s2);font-size:14px;font-weight:500;transition:border-color .2s,background .2s}
+.act:hover{border-color:var(--gline)}
+.act svg{width:18px;height:18px}
+.close{position:absolute;top:18px;right:18px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--s2);cursor:pointer;display:grid;place-items:center}
+.close svg{width:14px;height:14px;stroke:var(--ink)}
+.mbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+@media(max-width:760px){.mbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mbar div{padding:16px 22px;border-right:1px solid var(--line)}
+.mbar div:last-child{border-right:0}
+.mbar dt{font-size:12px;color:var(--mute);margin-bottom:4px}
+.mbar dd{margin:0;font-size:14px}
+.note{margin:18px 28px 0;padding:12px 16px;border-radius:12px;border:1px solid rgba(217,163,106,.3);background:rgba(217,163,106,.07);color:#e7c39a;font-size:14px}
+.tl{padding:8px 28px 28px}
+@media(max-width:600px){.tl{padding:8px 16px 20px}.note{margin:16px 16px 0}.mbar div{padding:14px 16px}}
+.tl h3{font-size:13px;font-weight:600;color:var(--mute);margin:24px 0 8px;display:flex;align-items:center;gap:10px}
+.tl h3.g{color:var(--gold)}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.thumb{width:48px;height:48px}.thumb svg{width:100%;height:100%;display:block}
+.st{font-weight:600;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.st .n{color:var(--mute);font-weight:500}
+.tb{font-size:11px;font-weight:500;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:#b8b8bd;background:rgba(255,255,255,.04)}
+.tb.g{color:var(--gold);border-color:var(--gline);background:var(--goldsoft)}
+.cr{color:var(--mute);font-size:13px;margin-top:3px}
+.cr b{color:#c7c7cc;font-weight:500}
+.tag{font-size:13px;font-style:italic;color:#c9b67a;margin-top:4px}
+.ra{display:flex;align-items:center;gap:6px}
+.dur{font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px;width:44px;text-align:right;margin-right:4px}
+.ib{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--s2);display:grid;place-items:center;cursor:pointer;transition:border-color .2s}
+.ib:hover{border-color:var(--gline)}
+.ib svg{width:16px;height:16px}
+.ib.bm svg{fill:none;stroke:var(--mute);stroke-width:2}
+.ib.bm[aria-pressed=true]{border-color:var(--gline);background:var(--goldsoft)}
+.ib.bm[aria-pressed=true] svg{fill:var(--gold);stroke:var(--gold)}
+@media(max-width:600px){.row{grid-template-columns:36px minmax(0,1fr);gap:10px}.thumb{width:36px;height:36px}.ra{grid-column:2;justify-content:flex-start}.dur{width:auto;text-align:left}}
+</style>
+<div class="scrim" id="scrim" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="sheet"></div>
+</div>
+
+<style>
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(440px,100%);background:rgba(13,13,16,.94);backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid var(--line)}
+.dh h2{font:600 28px/1 var(--serif);margin:0}
+.dbody{overflow-y:auto;padding:8px 20px 20px;flex:1}
+.si{padding:16px 0;border-bottom:1px solid var(--line)}
+.si .t{font-weight:600;font-size:15px}
+.si .m{color:var(--mute);font-size:13px;margin:2px 0 10px}
+.si textarea{width:100%;min-height:64px;resize:vertical;border-radius:12px;border:1px solid var(--line);background:var(--s2);padding:10px 12px;font-size:16px;outline:none}
+.si textarea:focus{border-color:var(--gline)}
+.si .x{margin-top:8px;background:none;border:0;color:var(--mute);font-size:13px;cursor:pointer;padding:6px 0}
+.si .x:hover{color:var(--ink)}
+.df{padding:16px 20px;border-top:1px solid var(--line);display:flex;gap:8px}
+.df button{flex:1;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--s2);font-weight:500;cursor:pointer}
+.df button.pri{background:var(--gold);color:#000;border-color:var(--gold)}
+.dempty{color:var(--mute);padding:40px 0;text-align:center;font-size:14px}
+</style>
+<aside class="drawer" id="drawer" aria-label="Shortlisted songs" aria-hidden="true">
+  <div class="dh"><h2>Shortlisted songs</h2><button class="close" style="position:static" id="closeSl" aria-label="Close shortlist"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="dbody" id="slBody"></div>
+  <div class="df"><button id="slCopy" class="pri">Copy shortlist</button><button id="slClear">Clear all</button></div>
+</aside>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICON = {
+  yt:'<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="#FF0033"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>',
+  imdb:'<svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3" fill="#F5C518"/><text x="12" y="15.6" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="8" fill="#000">IMDb</text></svg>',
+  bm:'<svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>'
+};
+let movies = [], filter = 'all', query = '';
+let sl = [];
+try { sl = JSON.parse(localStorage.getItem('arr-shortlist') || '[]'); } catch(e) {}
+const saveSl = () => { try { localStorage.setItem('arr-shortlist', JSON.stringify(sl)); } catch(e) {} };
+
+// ── Original generated artwork (no third-party posters) ──
+const hash = s => [...s].reduce((a,c)=>(a*31 + c.charCodeAt(0))>>>0, 7);
+const rng = seed => () => ((seed = (seed*1664525 + 1013904223)>>>0) / 4294967296);
+const TONES = ['#D4AF37','#E6C77A','#C9895B','#D9A5A0','#B9BCC4'];
+const MOTIF = {'inji-vellam':'lotus','thiruda-thiruda':'diamond','lal-salaam':'ball','maamannan':'crown','pathu-thala':'blades','99-songs-tamil':'record','ayalaan':'orbit','jodhaa-akbar-tamil':'arch','cobra':'mask','bigil':'ball','sarkar':'rays','chekka-chivantha-vaanam':'sun','mersal':'star','kaatru-veliyidai':'wings','o-kadhal-kanmani':'skyline','i':'shards','kaaviya-thalaivan':'mask','kochadaiiyaan':'temple','ambikapathy':'flame','maryan':'sun','kadal':'waves','raavanan':'forest','vinnaithaandi-varuvaayaa':'stars','sakkarakatti':'dots','guru-tamil':'rays','aayutha-ezhuthu':'aytham','kadhal-virus':'reel','thaalamum-melamum':'drum','manitha-manitha':'blades','parasuram':'shield','kangalal-kaidhu-sei':'eye','lingaa':'arch','24':'clock','alaipayuthey':'waves','kandukondain-kandukondain':'rings','star':'star','rhythm':'elements','thenali':'dots','paarthale-paravasam':'eye','udhaya':'sun','thug-life':'crown'};
+function art(kind, c, r){
+  const st = `fill="none" stroke="${c}" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"`;
+  const pt = (n, R, r2, cx, cy, rot=-90) => Array.from({length:n*2},(_,i)=>{const a=(rot+i*180/n)*Math.PI/180, d=i%2?r2:R; return `${(cx+d*Math.cos(a)).toFixed(1)},${(cy+d*Math.sin(a)).toFixed(1)}`}).join(' ');
+  switch(kind){
+    case 'waves': return Array.from({length:8},(_,i)=>{const y=34+i*8;return `<path d="M-5 ${y} Q20 ${y-9} 45 ${y} T95 ${y} T145 ${y}" ${st} opacity="${1-i*.1}"/>`}).join('')+`<circle cx="72" cy="24" r="7" ${st}/>`;
+    case 'rings': return `<circle cx="40" cy="56" r="20" ${st}/><circle cx="60" cy="56" r="20" ${st}/><circle cx="50" cy="56" r="2" fill="${c}"/>`;
+    case 'crown': return `<path d="M28 72 L28 46 L39 58 L50 38 L61 58 L72 46 L72 72Z" ${st}/><path d="M25 79 H75" ${st}/>${[[28,46],[50,38],[72,46]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.2" fill="${c}"/>`).join('')}<circle cx="50" cy="63" r="3" ${st}/>`;
+    case 'blades': return `<path d="M18 96 L82 18" ${st}/><path d="M30 100 L88 30" ${st} opacity=".6"/><path d="M12 84 L70 14" ${st} opacity=".4"/><path d="M44 62 l8 -2 l-2 8z" fill="${c}"/>`;
+    case 'orbit': return `<circle cx="50" cy="56" r="12" fill="${c}" fill-opacity=".18" ${st}/><ellipse cx="50" cy="56" rx="36" ry="10" transform="rotate(-20 50 56)" ${st}/><ellipse cx="50" cy="56" rx="26" ry="31" transform="rotate(35 50 56)" ${st} opacity=".5"/><circle cx="83" cy="45" r="2.4" fill="${c}"/>`;
+    case 'rays': return `<path d="M12 76 H88" ${st}/><path d="M30 76 A20 20 0 0 1 70 76" ${st}/>`+Array.from({length:9},(_,i)=>{const a=(180+22.5*i)*Math.PI/180;return `<path d="M${(50+26*Math.cos(a)).toFixed(1)} ${(76+26*Math.sin(a)).toFixed(1)} L${(50+42*Math.cos(a)).toFixed(1)} ${(76+42*Math.sin(a)).toFixed(1)}" ${st}/>`}).join('');
+    case 'sun': return `<circle cx="50" cy="50" r="17" fill="${c}" fill-opacity=".14" ${st}/>`+[70,77,84,91].map((y,i)=>`<path d="M${20+i*7} ${y} H${80-i*7}" ${st} opacity="${1-i*.2}"/>`).join('');
+    case 'ball': return `<circle cx="60" cy="56" r="14" ${st}/><path d="M50 46 Q58 56 50 66 M70 46 Q62 56 70 66" ${st}/><path d="M8 104 Q28 30 46 50" ${st} stroke-dasharray="2 3"/>`;
+    case 'forest': return [[22,40],[38,28],[55,34],[72,24],[86,44]].map(([x,t])=>`<path d="M${x} ${t} L${x-11} 84 L${x+11} 84Z" ${st}/><path d="M${x} 84 V92" ${st}/>`).join('')+`<path d="M6 92 H94" ${st}/>`;
+    case 'skyline': return [[14,60,12],[28,44,10],[40,54,14],[56,36,10],[68,50,12],[82,62,10]].map(([x,t,w])=>`<rect x="${x}" y="${t}" width="${w}" height="${88-t}" ${st}/>`).join('')+`<circle cx="74" cy="24" r="6" ${st}/><path d="M6 88 H94" ${st}/>`;
+    case 'mask': return `<path d="M30 34 Q50 28 70 34 Q72 68 50 82 Q28 68 30 34Z" ${st}/><path d="M37 48 Q42 44 46 48 M54 48 Q58 44 63 48" ${st}/><path d="M40 64 Q50 72 60 64" ${st}/>`;
+    case 'record': return Array.from({length:7},(_,i)=>`<circle cx="50" cy="56" r="${8+i*5}" ${st} opacity="${1-i*.11}"/>`).join('')+`<circle cx="50" cy="56" r="2.4" fill="${c}"/>`;
+    case 'lotus': return [-64,-32,0,32,64].map(a=>`<path d="M50 78 C40 62 42 46 50 34 C58 46 60 62 50 78Z" transform="rotate(${a} 50 78)" ${st} opacity="${a?0.7:1}"/>`).join('')+`<path d="M18 86 Q34 82 50 86 T82 86" ${st}/>`;
+    case 'arch': return `<path d="M28 92 V56 Q28 36 50 24 Q72 36 72 56 V92" ${st}/><path d="M36 92 V60 Q36 44 50 34 Q64 44 64 60 V92" ${st} opacity=".6"/><path d="M20 92 H80" ${st}/><circle cx="50" cy="19" r="2" fill="${c}"/>`;
+    case 'temple': return Array.from({length:6},(_,i)=>{const y=88-i*10,w=34-i*5;return `<path d="M${50-w} ${y} L${50-w+3} ${y-10} H${50+w-3} L${50+w} ${y}Z" ${st} opacity="${1-i*.08}"/>`}).join('')+`<circle cx="50" cy="24" r="3" fill="${c}"/>`;
+    case 'flame': return `<circle cx="50" cy="52" r="24" fill="${c}" fill-opacity=".07"/><path d="M32 70 Q50 86 68 70Z" ${st}/><path d="M50 66 C40 55 47 42 50 30 C53 42 60 55 50 66Z" fill="${c}" fill-opacity=".25" ${st}/>`;
+    case 'stars': return `<polygon points="${pt(4,16,4,50,52,-90)}" ${st}/>`+Array.from({length:9},()=>`<circle cx="${(8+r()*84).toFixed(1)}" cy="${(14+r()*80).toFixed(1)}" r="${(.6+r()*1.2).toFixed(1)}" fill="${c}"/>`).join('');
+    case 'star': return `<polygon points="${pt(5,24,10,50,56)}" ${st}/><polygon points="${pt(5,14,6,50,56)}" ${st} opacity=".5"/>`;
+    case 'wings': return [1,-1].map(d=>[0,1,2].map(i=>`<path d="M50 62 Q${50+d*(18+i*8)} ${40-i*8} ${50+d*(38+i*4)} ${46-i*10}" ${st} opacity="${1-i*.25}"/>`).join('')).join('')+`<circle cx="50" cy="62" r="2.4" fill="${c}"/>`;
+    case 'shards': return Array.from({length:6},()=>{const x=20+r()*60,y=28+r()*56,a=r()*6;return `<polygon points="${x},${y} ${(x+8+r()*10).toFixed(1)},${(y+Math.sin(a)*12).toFixed(1)} ${(x+Math.cos(a)*10).toFixed(1)},${(y+12+r()*8).toFixed(1)}" ${st}/>`}).join('');
+    case 'dots': return Array.from({length:16},()=>`<circle cx="${(10+r()*80).toFixed(1)}" cy="${(20+r()*72).toFixed(1)}" r="${(1+r()*4).toFixed(1)}" ${r()>.5?`fill="${c}" fill-opacity=".5"`:st}/>`).join('');
+    case 'aytham': return [[50,38],[36,64],[64,64]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="${c}"/>`).join('')+`<circle cx="50" cy="55" r="30" ${st} opacity=".4"/>`;
+    case 'reel': return `<circle cx="50" cy="54" r="24" ${st}/><circle cx="50" cy="54" r="4" ${st}/>`+Array.from({length:5},(_,i)=>{const a=(i*72-90)*Math.PI/180;return `<circle cx="${(50+14*Math.cos(a)).toFixed(1)}" cy="${(54+14*Math.sin(a)).toFixed(1)}" r="5" ${st}/>`}).join('')+`<path d="M74 54 Q84 80 70 92" ${st}/>`;
+    case 'drum': return `<ellipse cx="50" cy="44" rx="22" ry="7" ${st}/><path d="M28 44 V72 Q50 84 72 72 V44" ${st}/><path d="M30 26 L48 42 M70 26 L52 42" ${st}/>`;
+    case 'shield': return `<path d="M50 30 L72 38 Q72 66 50 82 Q28 66 28 38Z" ${st}/><path d="M50 38 V74 M36 52 H64" ${st} opacity=".6"/>`;
+    case 'eye': return `<path d="M18 56 Q50 28 82 56 Q50 84 18 56Z" ${st}/><circle cx="50" cy="56" r="11" ${st}/><circle cx="50" cy="56" r="4" fill="${c}"/>`;
+    case 'clock': return `<circle cx="50" cy="56" r="25" ${st}/>`+Array.from({length:12},(_,i)=>{const a=i*30*Math.PI/180;return `<path d="M${(50+21*Math.cos(a)).toFixed(1)} ${(56+21*Math.sin(a)).toFixed(1)} L${(50+24*Math.cos(a)).toFixed(1)} ${(56+24*Math.sin(a)).toFixed(1)}" ${st}/>`}).join('')+`<path d="M50 56 V40 M50 56 L61 61" ${st}/>`;
+    case 'elements': { const v=Array.from({length:5},(_,i)=>{const a=(i*72-90)*Math.PI/180;return [50+24*Math.cos(a),56+24*Math.sin(a)]}); return `<polygon points="${v.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ')}" ${st}/>`+v.map(([x,y])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#111114" ${st}/>`).join('')+`<circle cx="50" cy="56" r="3" fill="${c}"/>`; }
+    case 'diamond': return `<polygon points="50,84 26,48 36,36 64,36 74,48" ${st}/><path d="M26 48 H74 M36 36 L44 48 L50 84 L56 48 L64 36 M44 48 L50 36 L56 48" ${st} opacity=".6"/>`;
+  }
+  return '';
+}
+function poster(m, small){
+  const h = hash(m.id), tone = TONES[h % TONES.length], kind = MOTIF[m.id] || 'record', gid = `g${h}${small?'s':''}`;
+  return `<div class="poster"><svg class="motif" viewBox="0 0 100 133" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="${gid}" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="${tone}" stop-opacity=".16"/><stop offset="1" stop-color="${tone}" stop-opacity="0"/></radialGradient></defs><rect width="100" height="133" fill="#0f0f12"/><rect width="100" height="133" fill="url(#${gid})"/><g transform="translate(0 -10)">${art(kind, tone, rng(h))}</g><rect x="4" y="4" width="92" height="125" fill="none" stroke="${tone}" stroke-opacity=".25" stroke-width=".4"/></svg>
+  ${m.posterUrl?`<img class="pimg" src="${esc(m.posterUrl)}" alt="${esc(m.title)} poster" referrerpolicy="no-referrer" decoding="async">`:''}<div class="py" style="color:${tone}">${esc(m.year)}</div><div class="pt">${esc(m.title)}</div>${small?'':`<div class="pc">Music · A. R. Rahman</div>`}</div>`;
+}
+// song mood thumbnails
+const MOODS = [
+  ['flame','Devotional','#E6C77A',/devotional|sufi|qawwali|hymn|bhajan|prayer|worship/],
+  ['moon','Lullaby','#B9BCC4',/lullaby/],
+  ['rings','Wedding','#D9A5A0',/wedding|bridal|vow|henna|mehendi|sangeet/],
+  ['drops','Rain','#9FB4C7',/rain|monsoon|hailstorm/],
+  ['note','Instrumental / Theme','#D4AF37',/instrumental|theme|score|orchestral|interlude|bonus|bit\b/],
+  ['mic','Rap / Hip-hop','#C9895B',/rap\b|hip-hop|hip hop|spoken/],
+  ['bolt','Rock','#C9895B',/rock/],
+  ['rays','Anthem','#D4AF37',/anthem|patriotic|mass|heroic|empower|pride|motivational|rousing/],
+  ['strings','Classical','#E6C77A',/classical|carnatic|raga|kalyani|kanada|bhairavi|charukesi|opera|poem/],
+  ['drum','Folk','#C9895B',/folk|gaana|tribal|stage|chant/],
+  ['bars','Dance / Pop','#D9A5A0',/dance|pop|electro|club|party|edm|reggaeton|latin|bhangra|tango|fusion|jazz|remix/],
+  ['tear','Melancholy','#B9BCC4',/lament|melanchol|haunting|mournful|aching|heartbreak|longing|wistful|ballad|reflect/],
+  ['heart','Romance','#D9A5A0',/melody|romance|romantic|duet|love/],
+];
+const mood = s => { const t=(s.genre+' '+s.sceneTheme+' '+s.title).toLowerCase(); return MOODS.find(m=>m[3].test(t)) || ['note','Song','#D4AF37']; };
+function songArt(k, c){
+  const st = `fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"`;
+  switch(k){
+    case 'heart': return `<path d="M24 34 C11 26 13 15 20 15 C22 15 24 17 24 19 C24 17 26 15 28 15 C35 15 37 26 24 34Z" ${st}/>`;
+    case 'drum': return `<ellipse cx="24" cy="20" rx="10" ry="3.5" ${st}/><path d="M14 20 V30 Q24 36 34 30 V20 M15 11 L22 18 M33 11 L26 18" ${st}/>`;
+    case 'bars': return [[13,22],[18,14],[23,18],[28,10],[33,20]].map(([x,t])=>`<path d="M${x} 36 V${t}" ${st}/>`).join('');
+    case 'flame': return `<path d="M14 30 Q24 38 34 30Z M24 28 C19 22 23 17 24 11 C25 17 29 22 24 28Z" ${st}/>`;
+    case 'mic': return `<rect x="20" y="10" width="8" height="15" rx="4" ${st}/><path d="M15 22 Q15 31 24 31 Q33 31 33 22 M24 31 V37 M19 37 H29" ${st}/>`;
+    case 'moon': return `<path d="M27 12 A12 12 0 1 0 35 31 A9 9 0 1 1 27 12Z" ${st}/><circle cx="35" cy="14" r="1.2" fill="${c}"/>`;
+    case 'rings': return `<circle cx="20" cy="25" r="8" ${st}/><circle cx="28" cy="25" r="8" ${st}/>`;
+    case 'drops': return [[17,14],[29,12],[23,24]].map(([x,y])=>`<path d="M${x} ${y} C${x-4} ${y+6} ${x-3} ${y+10} ${x} ${y+10} C${x+3} ${y+10} ${x+4} ${y+6} ${x} ${y}Z" ${st}/>`).join('');
+    case 'note': return `<ellipse cx="19" cy="32" rx="5" ry="3.8" fill="${c}"/><path d="M24 31 V12 Q31 14 33 21" ${st}/>`;
+    case 'bolt': return `<path d="M27 9 L15 27 H23 L20 39 L33 20 H25 Z" ${st}/>`;
+    case 'rays': return `<path d="M15 33 A9 9 0 0 1 33 33 M10 33 H38" ${st}/>`+[180,225,270,315,360].map(a=>{const r=a*Math.PI/180;return `<path d="M${(24+12*Math.cos(r)).toFixed(1)} ${(33+12*Math.sin(r)).toFixed(1)} L${(24+17*Math.cos(r)).toFixed(1)} ${(33+17*Math.sin(r)).toFixed(1)}" ${st}/>`}).join('');
+    case 'strings': return `<circle cx="16" cy="31" r="6" ${st}/><path d="M20 27 L35 12 M18 25 L33 10 M33 10 L37 14" ${st}/>`;
+    case 'tear': return `<path d="M24 11 C18 20 17 26 17 29 A7 7 0 0 0 31 29 C31 26 30 20 24 11Z" ${st}/>`;
+  }
+  return '';
+}
+function songThumb(s){
+  const [k, name, c] = mood(s);
+  return `<div class="thumb" title="${esc(name)}"><svg viewBox="0 0 48 48" aria-label="${esc(name)}"><rect width="48" height="48" rx="11" fill="${c}" fill-opacity=".1"/><rect x=".5" y=".5" width="47" height="47" rx="10.5" fill="none" stroke="${c}" stroke-opacity=".35"/>${songArt(k,c)}</svg></div>`;
+}
+
+const hay = m => [m.title, m.genre, m.theme, m.instruments.join(' '), ...m.songs.map(s => [s.title,s.singers,s.lyricists,s.genre,s.sceneTheme].join(' '))].join(' ').toLowerCase();
+function visible(){
+  return movies.filter(m => {
+    if (filter === 'theme' && !m.themeCount) return false;
+    if (filter !== 'all' && filter !== 'theme' && m.label !== filter) return false;
+    if (!query) return true;
+    return m._hay.includes(query);
+  });
+}
+const songMatches = m => query ? m.songs.filter(s => [s.title,s.singers,s.lyricists,s.genre,s.sceneTheme].join(' ').toLowerCase().includes(query)).length : 0;
+
+function card(m){
+  const sm = songMatches(m);
+  const warn = m.dataStatus !== 'verified' ? `<span class="bdg w">${m.dataStatus==='pending'?'Tracklist pending':'Verify'}</span>` : '';
+  return `<button class="card" data-id="${esc(m.id)}" aria-label="${esc(m.title)} (${m.year})">${poster(m)}
+  <div class="cbody"><h3>${esc(m.title)}<small>${m.year}</small></h3>${sm?`<div class="match">${sm} matching song${sm>1?'s':''}</div>`:''}
+  <div class="badges"><span class="bdg">${m.songCount} Song${m.songCount===1?'':'s'}</span>${m.themeCount?`<span class="bdg g">${m.themeCount} Theme</span>`:''}${warn}</div></div></button>`;
+}
+
+function render(){
+  const v = visible();
+  const total = movies.reduce((a,m)=>a+m.songs.length,0);
+  $('#stM').textContent = movies.length;
+  $('#stS').textContent = total;
+  $('#stT').textContent = movies.reduce((a,m)=>a+m.themeCount,0);
+  const html = ['Sony Music','Saregama'].map(lab => {
+    const list = v.filter(m => m.label === lab).sort((a,b)=>b.year-a.year);
+    if (!list.length) return '';
+    return `<section class="label"><div class="lhead"><h2>${lab.toUpperCase()}</h2><span>${list.length} film${list.length>1?'s':''}</span></div><div class="grid">${list.map(card).join('')}</div></section>`;
+  }).join('');
+  $('#catalog').innerHTML = html || `<p class="empty">Nothing matches “${esc(query)}”. Try a singer, a mood like “wedding”, or a film title.</p>`;
+  syncPosters();
+}
+
+const isSl = id => sl.some(x => x.id === id);
+function row(m, s){
+  const on = isSl(s.id);
+  return `<div class="row${s.isTitleOrTheme?' th':''}">${songThumb(s)}
+  <div><div class="st"><span><span class="n">${s.trackNumber}.</span> “${esc(s.title)}”</span><span class="tb${s.isTitleOrTheme?' g':''}">${s.isTitleOrTheme?'Title / Theme':'Song'}</span></div>
+  <div class="cr">Lyrics <b>${esc(s.lyricists||'Not credited per track')}</b> · Singers <b>${esc(s.singers||'—')}</b></div>
+  <div class="tag">${esc(s.genre)}${s.sceneTheme?' • '+esc(s.sceneTheme):''}</div></div>
+  <div class="ra"><span class="dur">${esc(s.duration||'—')}</span>
+  <a class="ib" href="${esc(s.youtubeUrl)}" target="_blank" rel="noopener noreferrer" title="${s.youtubeVerified?'Watch on YouTube':'Search on YouTube'}" aria-label="YouTube: ${esc(s.title)}">${ICON.yt}</a>
+  <a class="ib" href="${esc(s.imdbUrl)}" target="_blank" rel="noopener noreferrer" title="IMDb soundtrack" aria-label="IMDb: ${esc(s.title)}">${ICON.imdb}</a>
+  <button class="ib bm" data-bm="${esc(s.id)}" aria-pressed="${on}" title="Shortlist for a scene" aria-label="Shortlist ${esc(s.title)}">${ICON.bm}</button></div></div>`;
+}
+
+let lastFocus = null;
+function openMovie(id){
+  const m = movies.find(x => x.id === id); if (!m) return;
+  lastFocus = document.activeElement;
+  const songs = m.songs.filter(s=>!s.isTitleOrTheme), themes = m.songs.filter(s=>s.isTitleOrTheme);
+  $('#sheet').innerHTML = `<div class="mhead">${poster(m,true)}<div>
+    <h2 id="mTitle">${esc(m.title)}</h2>
+    <div class="meta1"><span class="bdg g">${esc(m.label)}</span><span>${m.year}</span><span>·</span><span>${m.songCount} song${m.songCount===1?'':'s'}</span><span>·</span><span>${m.themeCount} title / theme</span></div>
+    <div class="actions"><a class="act" href="${esc(m.youtubeUrl)}" target="_blank" rel="noopener noreferrer">${ICON.yt}YouTube jukebox</a><a class="act" href="${esc(m.imdbUrl)}" target="_blank" rel="noopener noreferrer">${ICON.imdb}${m.imdbVerified?'IMDb':'Find on IMDb'}</a></div>
+  </div><button class="close" id="mClose" aria-label="Close">${ICON.x}</button></div>
+  <dl class="mbar" style="margin:0"><div><dt>Genre</dt><dd>${esc(m.genre)}</dd></div><div><dt>Theme</dt><dd>${esc(m.theme)}</dd></div><div><dt>Musical instruments used</dt><dd>${esc(m.instruments.join(', '))}</dd></div><div><dt>Release year</dt><dd>${m.year}</dd></div></dl>
+  ${m.note?`<div class="note">${esc(m.note)}</div>`:''}
+  <div class="tl">${songs.length?`<h3>Songs · ${songs.length}</h3>${songs.map(s=>row(m,s)).join('')}`:''}
+  ${themes.length?`<h3 class="g">Title / Theme songs · ${themes.length}</h3>${themes.map(s=>row(m,s)).join('')}`:''}
+  ${!m.songs.length?'<p class="empty">No confirmed tracklist yet.</p>':''}</div>`;
+  syncPosters();
+  $('#scrim').classList.add('on'); $('#scrim').setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+  $('#mClose').focus();
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+}
+function closeMovie(){
+  $('#scrim').classList.remove('on'); $('#scrim').setAttribute('aria-hidden','true');
+  document.body.style.overflow = '';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  lastFocus?.focus?.();
+}
+
+function renderSl(){
+  $('#slCount').textContent = sl.length;
+  $('#slBody').innerHTML = sl.length ? sl.map((x,i) => `<div class="si"><div class="t">${i+1}. “${esc(x.title)}”</div><div class="m">${esc(x.movie)} (${esc(x.year)}) · ${esc(x.singers)}${x.duration?' · '+esc(x.duration):''}</div>
+    <textarea id="note-${esc(x.id)}" data-note="${esc(x.id)}" placeholder="Scene note — e.g. Cake cutting, opening montage">${esc(x.note||'')}</textarea>
+    <button class="x" data-rm="${esc(x.id)}">Remove</button></div>`).join('')
+    : '<p class="dempty">Tap the bookmark on any song to add it to a scene.</p>';
+}
+function toggleSl(id){
+  const i = sl.findIndex(x => x.id === id);
+  if (i >= 0) sl.splice(i,1);
+  else { for (const m of movies) { const s = m.songs.find(s=>s.id===id); if (s) { sl.push({id, title:s.title, movie:m.title, year:m.year, singers:s.singers, duration:s.duration, youtube:s.youtubeUrl, note:''}); break; } } }
+  saveSl(); renderSl();
+  document.querySelectorAll(`[data-bm="${CSS.escape(id)}"]`).forEach(b => b.setAttribute('aria-pressed', isSl(id)));
+}
+const openSl = () => { renderSl(); $('#drawer').classList.add('on'); $('#drawer').setAttribute('aria-hidden','false'); $('#closeSl').focus(); };
+const closeSl = () => { $('#drawer').classList.remove('on'); $('#drawer').setAttribute('aria-hidden','true'); };
+
+// poster images: show on load, sync cached images, retry once on transient failure, else fall back to the gold typographic poster
+function syncPosters(){
+  document.querySelectorAll('img.pimg').forEach(t => { if (t.complete && t.naturalWidth) t.parentElement?.classList.add('has-img'); });
+}
+addEventListener('load', e => { const t=e.target; if (t.classList?.contains('pimg') && t.naturalWidth) t.parentElement?.classList.add('has-img'); }, true);
+addEventListener('error', e => {
+  const t=e.target;
+  if (!t.classList?.contains('pimg')) return;
+  if (!t.dataset.retried) {
+    t.dataset.retried = '1';
+    const src = t.getAttribute('src');
+    setTimeout(() => { if (t.isConnected) t.src = src; }, 600 + Math.random() * 900);
+    return;
+  }
+  t.remove();
+}, true);
+
+// events
+$('#q').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
+document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () => {
+  filter = p.dataset.f; document.querySelectorAll('.pill').forEach(x => x.setAttribute('aria-pressed', x===p)); render();
+}));
+$('#catalog').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) openMovie(c.dataset.id); });
+$('#scrim').addEventListener('click', e => {
+  if (e.target.id === 'scrim' || e.target.closest('#mClose')) return closeMovie();
+  const b = e.target.closest('[data-bm]'); if (b) toggleSl(b.dataset.bm);
+});
+$('#openSl').addEventListener('click', openSl);
+$('#closeSl').addEventListener('click', closeSl);
+$('#slBody').addEventListener('click', e => { const r = e.target.closest('[data-rm]'); if (r) toggleSl(r.dataset.rm); });
+$('#slBody').addEventListener('input', e => { const id = e.target.dataset.note; const x = sl.find(y=>y.id===id); if (x) { x.note = e.target.value; saveSl(); } });
+$('#slClear').addEventListener('click', () => { if (!sl.length) return; sl = []; saveSl(); renderSl(); document.querySelectorAll('[data-bm]').forEach(b=>b.setAttribute('aria-pressed','false')); });
+$('#slCopy').addEventListener('click', async e => {
+  const txt = sl.map((x,i)=>`${i+1}. ${x.title} — ${x.movie} (${x.year}) · ${x.singers}${x.duration?' · '+x.duration:''}${x.note?'\n   Scene: '+x.note:''}\n   ${x.youtube}`).join('\n');
+  try { await navigator.clipboard.writeText(txt || 'Shortlist is empty'); e.target.textContent = 'Copied'; } catch(err) { e.target.textContent = 'Copy blocked'; }
+  setTimeout(()=>e.target.textContent='Copy shortlist', 1600);
+});
+addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#drawer').classList.contains('on')) closeSl(); else if ($('#scrim').classList.contains('on')) closeMovie(); } });
+addEventListener('hashchange', () => { const id = location.hash.slice(1); if (id && movies.some(m=>m.id===id)) openMovie(id); });
+addEventListener('claude:export', e => e.detail.setRows('#catalog', movies.flatMap(m => m.songs.map(s => ({Label:m.label, Film:m.title, Year:m.year, Track:s.trackNumber, Song:s.title, Type:s.isTitleOrTheme?'Title / Theme':'Song', Lyricists:s.lyricists, Singers:s.singers, Duration:s.duration||'', Tag:`${s.genre} • ${s.sceneTheme}`, YouTube:s.youtubeUrl, IMDb:s.imdbUrl, Shortlisted:isSl(s.id)?'Yes':''})))));
+
+fetch('data.json').then(r => r.json()).then(d => {
+  movies = d.map(m => Object.assign(m, {_hay: hay(m)}));
+  render(); renderSl();
+  const id = location.hash.slice(1); if (id && movies.some(m=>m.id===id)) openMovie(id);
+}).catch(() => { $('#catalog').innerHTML = '<p class="empty">The catalogue could not be loaded. Reload the page to try again.</p>'; });
+}
+</script>
+</body>
+</html>
